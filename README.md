@@ -30,7 +30,7 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=moonylit&timezone=Asia%2FKolkata&background=050505&border=3A3A3A&ring=5B58FF&fire=FF7A1A&currStreakLabel=F5E23C&sideLabels=4FF0E0&currStreakNum=E8E8E8&sideNums=E8E8E8&dates=8A8A8A&stroke=3A3A3A" alt="Contribution streak"/>
+  <img src="./profile/streak.svg" alt="Contribution streak"/>
 </p>
 
 <!-- Contribution snake: appears after the snake workflow (.github/workflows/snake.yml) has run once. -->
