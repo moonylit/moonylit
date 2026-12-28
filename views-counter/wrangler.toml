@@ -1,0 +1,16 @@
+# Deploy with: npx wrangler deploy
+name = "profile-views"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+preview_urls = false
+minify = true
+keep_vars = true # GITHUB_NETWORKS is set on Cloudflare
+
+[observability]
+enabled = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "profile-views"
+database_id = "a9d80581-69c5-4e61-af38-f02772518efe"

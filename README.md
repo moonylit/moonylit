@@ -1,4 +1,4 @@
-<!-- Profile README for github.com/moonylit. Retro terminal theme. Panels live in assets/ (custom SVG, animated). -->
+<!-- Profile README for github.com/moonylit. Retro terminal theme. Panels live in assets/ (custom SVG, animated); the live views counter is in views-counter/. -->
 
 <p align="center">
   <img src="assets/upload-c87379ba9573d792.svg" width="100%" alt="MOONYLIT. System online."/>
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/upload-48569140e0c468ad.svg" width="100%" alt="A pixel F1 car lapping a neon circuit, with start lights and team radio."/>
+  <img src="https://profile-views.moonylit.workers.dev/views.svg" width="100%" alt="Live profile views: each digit of the count is carried by a pixel F1 car on the grid. A new view sends the old car off and the next one rolls in."/>
 </p>
 
 <p align="center">
