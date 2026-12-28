@@ -1,4 +1,4 @@
-name: Streak card
+name: Profile cards
 
 on:
   schedule:
@@ -27,12 +27,30 @@ jobs:
           path: profile/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Save the card if it changed
+      - uses: stats-organization/github-readme-stats-action@v2
+        continue-on-error: true # the last good card stays
+        with:
+          card: stats
+          options: "username=moonylit&show_icons=true&hide_rank=true&card_width=420&bg_color=050505&border_color=3a3a3a&title_color=F5E23C&icon_color=4FF0E0&text_color=E8E8E8"
+          path: profile/stats.svg
+          fail_on_error: true
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: stats-organization/github-readme-stats-action@v2
+        continue-on-error: true
+        with:
+          card: top-langs
+          options: "username=moonylit&layout=compact&langs_count=6&card_width=320&bg_color=050505&border_color=3a3a3a&title_color=F5E23C&text_color=E8E8E8"
+          path: profile/top-langs.svg
+          fail_on_error: true
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Save the cards if they changed
         run: |
-          git add profile/streak.svg
+          git add profile/*.svg
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update streak card"
+          git commit -m "Update profile cards"
           git pull --rebase
           git push
