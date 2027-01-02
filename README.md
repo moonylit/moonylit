@@ -26,7 +26,7 @@
 
 <p align="center">
   <img height="170" src="./profile/stats.svg" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moonylit&layout=compact&langs_count=6&card_width=320&bg_color=050505&border_color=3a3a3a&title_color=F5E23C&text_color=E8E8E8" alt="Top languages"/>
+  <img height="170" src="./profile/top-langs.svg" alt="Top languages"/>
 </p>
 
 <p align="center">
